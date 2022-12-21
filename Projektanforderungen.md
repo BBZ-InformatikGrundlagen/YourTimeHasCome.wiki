@@ -22,3 +22,7 @@ Die Zeit soll zusätzlich über ein RGB LCD Display ausgegeben werden.
 Die Schnittstelle zu dem Display erfolgt per Software SPI
 Es soll ein String auf das Display geschrieben werden.
 Es sollen alle ASCII Zeichen auf das Display ausgegeben werden können.
+
+## Zeitplan
+
+![image](https://user-images.githubusercontent.com/118005268/206871490-16f0d3d7-3c20-47ee-abe2-949092472cbe.png)
