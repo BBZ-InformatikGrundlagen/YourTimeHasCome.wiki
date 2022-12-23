@@ -3,7 +3,7 @@
 
 ## Anforderungen
 
-### Muss
+### __Muss__
 
 #### Handhabung
 - Die Uhr speichert die Aktuelle Uhrzeit auf einem RTC IC.
@@ -18,7 +18,7 @@
 #### Kommunikation
 - Die Schnittstelle zu dem RTC IC ist mit I2C zu bewerkstelligen.
 
-### Wunsch
+### __Wunsch__
 
 #### Handhabung
 - Es soll zusätzlich zur Weckfunktion einen Stoppuhrfunktion beinhalten.
