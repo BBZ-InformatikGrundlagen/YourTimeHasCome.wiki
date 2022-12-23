@@ -16,17 +16,17 @@
 - Eine LED zeigt das der Mikrobit eingeschaltet ist.
 
 #### Kommunikation
-Die Schnittstelle zu dem RTC IC ist mit I2C zu bewerkstelligen.
+- Die Schnittstelle zu dem RTC IC ist mit I2C zu bewerkstelligen.
 
 ### Wunsch
 
 #### Handhabung
-Es soll zusätzlich zur Weckfunktion einen Stoppuhrfunktion beinhalten.
+- Es soll zusätzlich zur Weckfunktion einen Stoppuhrfunktion beinhalten.
 
 #### Anzeige
-Die Zeit soll zusätzlich über ein RGB LCD Display ausgegeben werden.
-Es soll ein String auf das Display geschrieben werden.
-Es sollen alle ASCII Zeichen auf das Display ausgegeben werden können.
+- Die Zeit soll zusätzlich über ein RGB LCD Display ausgegeben werden.
+- Es soll ein String auf das Display geschrieben werden.
+- Es sollen alle ASCII Zeichen auf das Display ausgegeben werden können.
 
 #### Kommunikation
 Die Schnittstelle zu dem Display soll per Software SPI erfolgen.
