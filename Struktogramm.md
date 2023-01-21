@@ -1,7 +1,7 @@
 In diesem Abschnitt sind alle Funktionen als Struktogramme abgelegt.
 
 # Main()
-![TempStgr_75821732890285209](https://user-images.githubusercontent.com/118005268/213875723-c42dd181-54d6-425a-83c0-af3a698c6c99.png)
+![TempStgr_1075100911536246130](https://user-images.githubusercontent.com/118005268/213877766-46b95529-dde7-4962-b529-b7809b507d45.png)
 
 # getValue()
 ![TempStgr_4656649778506412571](https://user-images.githubusercontent.com/118005268/213875740-ca39779c-62dd-4372-9563-07d94f80a3ed.png)
