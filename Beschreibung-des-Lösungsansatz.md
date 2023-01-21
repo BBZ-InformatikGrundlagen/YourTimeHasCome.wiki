@@ -29,8 +29,13 @@ void spiSendByte(int eightbits)
 void displayInit()
 void displaySendChar(char Charakter, char cursor,int color)
 void displaySendString(char str[15], int color)
-displayClear(void)
+void displayClear(void)
 ```
+spiSendByte => Sendet die Daten über die SPI Schnittstelle an das externe Display
+displayInit => Initialisiert das externe Display und konfiguriert den "normalen" Zustand
+displaySendChar => erlaubt es ASCII Zeichen auf das Display darzustellen
+displaySendString => Senden maximal 15 Zeichen und deren Einstellungen ans externe Display
+displayClear => setzt das externe Display zurück
 
 ## Main()
 
@@ -122,9 +127,30 @@ anschliessend werden die Daten über die $I^2C$ Verbindung auf den RTC geschrieb
 ## clockReadData()
 
 ### Grundbeschreibung
-### Durchführung
+Mit dieser Funktion werden die Daten aus dem RTC gelesen und für die entsprechende Anzeigemöglichkeit vorbereitet
 
+### Durchführung
+Zuerst werden alle 19 Register des RTCs ausgelesen und in ein Buffer gespeichert. 
+Das RTC speichert die Stunden und die Minuten als Zehner- und Einereinheit auf verschiedene Bits ab. 
+
+
+
+mit den Variablen minuteHigh (für die Zehnerminuten) und minuteLOW (Für die Einerminuten) wird das erste Register aufgeteilt. Dies wird folgendermassen durchgeführt:
+- Verschiebe die ersten 4 Bits und 4 stellen nach rechts und speichere diesen Wert in der Zehnervariable
+- Speicher die zweiten 4 Bits des Buffers und speichere diesen Wert in die Einervariable
+
+## externes Display
+
+dies wird mit dem Register für die Minuten und mit dem Register der Stunden durchgeführt. Das Resultat sind aufbereitete Daten im BCD Format, welche mit sprintf für das externe Display vorbereitet ist
+
+## Mircobit 5x5 Pixelmarix
+Die Einzelne Variablen werden mithilfe von FOR-Schleifen in ein Pixel-Array.
+gespeichert. Die Positionen im Pixel-Array werden mit uBit.display.setDisplayMode auf die 5x5 Pixelmatrix des Microbits ausgegeben
+ 
 ## clockWriteData()
 
 ### Grundbeschreibung
+Diese Funktion befüllt ein Register, welche alle vorbereitete Daten auf das RTC schreibt. Das RTC verwendet diese Datenregister um die Zeit zu speichern und zu manipulieren
+
 ### Durchführung
+Es wird das Array writeRegister [20] erstellt. Jede Zeile des Arrays entspricht einem Register des RTCs. Mit den vorbereiteten Buffer werden somit die Daten im Array (writeRegister) gespeichert. mit uBit.i2c.write wird der Schreibvorgang mit dem $I^2C$-Protokoll auf das RTC geschrieben.
