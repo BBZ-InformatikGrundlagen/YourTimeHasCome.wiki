@@ -31,11 +31,12 @@ void displaySendChar(char Charakter, char cursor,int color)
 void displaySendString(char str[15], int color)
 void displayClear(void)
 ```
-spiSendByte => Sendet die Daten über die SPI Schnittstelle an das externe Display
-displayInit => Initialisiert das externe Display und konfiguriert den "normalen" Zustand
-displaySendChar => erlaubt es ASCII Zeichen auf das Display darzustellen
-displaySendString => Senden maximal 15 Zeichen und deren Einstellungen ans externe Display
-displayClear => setzt das externe Display zurück
+|Funktionsname| Kurzbeschreibung|
+|spiSendByte | Sendet die Daten über die SPI Schnittstelle an das externe Display |
+|displayInit | Initialisiert das externe Display und konfiguriert den "normalen" Zustand |
+|displaySendChar | erlaubt es ASCII Zeichen auf das Display darzustellen |
+|displaySendString |  Senden maximal 15 Zeichen und deren Einstellungen ans externe Display |
+|displayClear |  setzt das externe Display zurück |
 
 ## Main()
 
@@ -95,7 +96,7 @@ Der Wert wird bewusst Asynchron herausgegeben damit dies als Nebenprozess unterb
 
 Nach betätigen der Betätigungknopfs wird der eingestellte Wert zurückgegeben.
 
-## program_start(int prog){()
+## program_start(int prog)
 
 ### Grundbeschreibung
 Diese Funktion ist eine simple SWITCH-CASE-Verzweigung, um das gewählte Programm starten zu können.
@@ -132,8 +133,6 @@ Mit dieser Funktion werden die Daten aus dem RTC gelesen und für die entspreche
 ### Durchführung
 Zuerst werden alle 19 Register des RTCs ausgelesen und in ein Buffer gespeichert. 
 Das RTC speichert die Stunden und die Minuten als Zehner- und Einereinheit auf verschiedene Bits ab. 
-
-
 
 mit den Variablen minuteHigh (für die Zehnerminuten) und minuteLOW (Für die Einerminuten) wird das erste Register aufgeteilt. Dies wird folgendermassen durchgeführt:
 - Verschiebe die ersten 4 Bits und 4 stellen nach rechts und speichere diesen Wert in der Zehnervariable
