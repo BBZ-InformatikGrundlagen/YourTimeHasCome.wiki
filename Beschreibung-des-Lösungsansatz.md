@@ -22,7 +22,7 @@ Als Wunsch-feature soll ein externes RGB-Display zusätzlich die Zeit im Dezimal
 beide Komponenten haben beim Programmieren für eine gewisse Schwierigkeit gesorgt, denn die verschiedene Dokumentationen sind unbrauchbar oder schlecht beschrieben. Zusätzlich ist das Programmieren ohne eine Debugg-Möglichkeit gewöhnungsbedürftig.
 
 
-### Nicht Detaillierte Funktionen
+### Nicht detaillierte Funktionen
 Im Programm sind Funktionen enthalten welche benötigt werden, dass die SPI-Schnittstelle funktionieren kann. Sowie die Ansteuerung des Displays. Diese Funktionen werden in dieser Dokumentation nicht im Detail beschrieben:
 ```
 void spiSendByte(int eightbits)
