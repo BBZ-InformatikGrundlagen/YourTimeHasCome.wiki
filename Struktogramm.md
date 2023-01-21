@@ -28,7 +28,7 @@ In diesem Abschnitt sind alle Funktionen als Struktogramme abgelegt.
 ![TempStgr_4889964010633084443](https://user-images.githubusercontent.com/118005268/213875880-15916852-975e-4c30-b51c-7ad3bae20de8.png)
 
 # clockReadData()
-![TempStgr_5781691986955803854](https://user-images.githubusercontent.com/118005268/213875898-84aeb8f9-4eb7-45ab-9c68-572fb7c6d2c6.png)
+![TempStgr_5416388050422344858](https://user-images.githubusercontent.com/118005268/213877992-eea5a19a-d141-4ca5-894d-f04869e5f03b.png)
 
 # clockWriteData()
 ![TempStgr_911195103997504285](https://user-images.githubusercontent.com/118005268/213875700-4da2c9b8-90a4-4ea5-bf3f-c8a8ebf32a04.png)
